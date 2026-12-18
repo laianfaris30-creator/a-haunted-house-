@@ -1,2 +1,2 @@
 # a-haunted-house-
-press the "space bar" key to turn the lights from the window on and off.
+press the "space bar" key to turn the window lights on and off.
